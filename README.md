@@ -33,7 +33,7 @@ Here are some ideas to get you started:
 - My own proposal for an improvement for Binary Splitting-Tree Slotted Aloha (BS-TSA) MAC protocol for RFID networks (Work in Progress - Autonomous Networking course)
 - Bachelor thesis on Deep Learning and WiFi-Sensing for Indoor Positioning of Robots using single AP (obtained dataset state of the art), designed my own custom CNN architecture and vanilla VAEs. I also fixed a data leakage on the original paper and dataset author's training pipeline. Manuscript in preparation for publication under Prometheus Laboratory. (Inspired by my CS courses, AI fever, high school specialization on finance, economics, and information systems, PH culture from healthcare, and personal interests on cool and innovative tech).
 ## Currently
-Deciding what to specialize in both research and industry.
+Deciding what to specialize in both research and industry. Learning to leverage AI in developing production software and research infrastructure ( to stay competitive ;) ).
 
 ### Current Activities
 - Research Assistant at Prometheus Lab of "La Sapienza" University of Rome.
