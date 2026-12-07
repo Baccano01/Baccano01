@@ -24,8 +24,8 @@ Here are some ideas to get you started:
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
-⚡ Fun fact: currently suffering from success 'cause of shiny-object syndrome! (I promise I'm not AI, even though I like to use hyphens and parenthesis).
 -->
+⚡ Fun fact: currently suffering from success 'cause of shiny-object syndrome! (I promise I'm not AI, even though I like to use hyphens and parenthesis).
 
 ## What I work on:
 - ML-driven sparse-matrix vector multiplication (SpMv) which learns from sparse matrices features and dynamically selects the optimal matrix format (CSR, COO, DIA, ELL) based on FLOP/s. The matrices are from the SuiteSparse Matrix Collection. My proposed extension is on exploring permutation for rearranging the matrix allowing for hybrid format. Extension of SMAT Autotuner PLDI 2013, reimplemented in C without original source code nor AI assistance. Benchmarked at Sapienza University of Rome CS Department Cluster. (Work in progress - Advanced Architecture Course).
